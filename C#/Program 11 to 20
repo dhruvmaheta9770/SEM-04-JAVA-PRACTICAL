@@ -1,0 +1,551 @@
+
+using System;
+
+// ==========================================
+// (11) FACTORIAL OF A NUMBER USING FOR LOOP
+// ==========================================
+
+class Factorial
+{
+    static void Main()
+    {
+        int num, fact = 1;
+
+        Console.Write("Enter a number: ");
+        num = Convert.ToInt32(Console.ReadLine());
+
+        for (int i = 1; i <= num; i++)
+        {
+            fact = fact * i;
+        }
+
+        Console.WriteLine("Factorial = " + fact);
+    }
+}
+
+
+// ==========================================
+// (12) QUESTION NOT PROVIDED
+// ==========================================
+
+
+// ==========================================
+// (13) CHECK PALINDROME NUMBER
+// ==========================================
+
+class Palindrome
+{
+    static void Main()
+    {
+        int num, temp, rem, rev = 0;
+
+        Console.Write("Enter a number: ");
+        num = Convert.ToInt32(Console.ReadLine());
+
+        temp = num;
+
+        while (num > 0)
+        {
+            rem = num % 10;
+            rev = rev * 10 + rem;
+            num = num / 10;
+        }
+
+        if (temp == rev)
+        {
+            Console.WriteLine("Number is Palindrome");
+        }
+        else
+        {
+            Console.WriteLine("Number is not Palindrome");
+        }
+    }
+}
+
+
+// ==========================================
+// (14) PRIME NUMBERS BETWEEN 1 AND 100
+// ==========================================
+
+class PrimeNumbers
+{
+    static void Main()
+    {
+        int i, j, count;
+
+        Console.WriteLine("Prime numbers between 1 and 100:");
+
+        for (i = 2; i <= 100; i++)
+        {
+            count = 0;
+
+            for (j = 1; j <= i; j++)
+            {
+                if (i % j == 0)
+                {
+                    count++;
+                }
+            }
+
+            if (count == 2)
+            {
+                Console.Write(i + " ");
+            }
+        }
+    }
+}
+
+
+// ==========================================
+// (15) FOREACH LOOP OVER STRING ARRAY
+// ==========================================
+
+class ForeachArray
+{
+    static void Main()
+    {
+        string[] names = { "Dhruv", "Rahul", "Amit", "Raj" };
+
+        Console.WriteLine("Names are:");
+
+        foreach (string name in names)
+        {
+            Console.WriteLine(name);
+        }
+    }
+}
+
+
+// ==========================================
+// (16) ONE-DIMENSIONAL ARRAY
+// ==========================================
+
+class OneDimensionalArray
+{
+    static void Main()
+    {
+        int[] arr = new int[5];
+
+        Console.WriteLine("Enter 5 elements:");
+
+        for (int i = 0; i < 5; i++)
+        {
+            arr[i] = Convert.ToInt32(Console.ReadLine());
+        }
+
+        Console.WriteLine("Array elements are:");
+
+        for (int i = 0; i < 5; i++)
+        {
+            Console.WriteLine(arr[i]);
+        }
+    }
+}
+
+
+// ==========================================
+// (17) TWO-DIMENSIONAL RECTANGULAR ARRAY
+// ==========================================
+
+class TwoDArray
+{
+    static void Main()
+    {
+        int[,] arr = new int[2, 2];
+
+        Console.WriteLine("Enter 4 elements:");
+
+        for (int i = 0; i < 2; i++)
+        {
+            for (int j = 0; j < 2; j++)
+            {
+                arr[i, j] = Convert.ToInt32(Console.ReadLine());
+            }
+        }
+
+        Console.WriteLine("Array elements are:");
+
+        for (int i = 0; i < 2; i++)
+        {
+            for (int j = 0; j < 2; j++)
+            {
+                Console.Write(arr[i, j] + "\t");
+            }
+            Console.WriteLine();
+        }
+    }
+}
+
+
+// ==========================================
+// (18) JAGGED ARRAY
+// ==========================================
+
+class JaggedArray
+{
+    static void Main()
+    {
+        int[][] arr = new int[3][];
+
+        arr[0] = new int[2];
+        arr[1] = new int[3];
+        arr[2] = new int[4];
+
+        Console.WriteLine("Enter array elements:");
+
+        for (int i = 0; i < arr.Length; i++)
+        {
+            for (int j = 0; j < arr[i].Length; j++)
+            {
+                arr[i][j] = Convert.ToInt32(Console.ReadLine());
+            }
+        }
+
+        Console.WriteLine("Jagged array elements are:");
+
+        for (int i = 0; i < arr.Length; i++)
+        {
+            for (int j = 0; j < arr[i].Length; j++)
+            {
+                Console.Write(arr[i][j] + "\t");
+            }
+            Console.WriteLine();
+        }
+    }
+}
+
+
+// ==========================================
+// (19) COUNT VOWELS AND CONSONANTS
+// ==========================================
+
+class VowelsConsonants
+{
+    static void Main()
+    {
+        string str;
+        int vowels = 0, consonants = 0;
+
+        Console.Write("Enter a string: ");
+        str = Console.ReadLine();
+
+        foreach (char ch in str.ToLower())
+        {
+            if (ch >= 'a' && ch <= 'z')
+            {
+                if (ch == 'a' || ch == 'e' || ch == 'i' ||
+                    ch == 'o' || ch == 'u')
+                {
+                    vowels++;
+                }
+                else
+                {
+                    consonants++;
+                }
+            }
+        }
+
+        Console.WriteLine("Vowels = " + vowels);
+        Console.WriteLine("Consonants = " + consonants);
+    }
+}
+
+
+// ==========================================
+// (20) REVERSE A STRING USING FOR LOOP
+// ==========================================
+
+class ReverseString
+{
+    static void Main()
+    {
+        string str, rev = "";
+
+        Console.Write("Enter a string: ");
+        str = Console.ReadLine();
+
+        for (int i = str.Length - 1; i >= 0; i--)
+        {
+            rev = rev + str[i];
+        }
+
+        Console.WriteLine("Reverse string = " + rev);
+    }
+}
+
+
+using System;
+
+// ==========================================
+// (11) FACTORIAL OF A NUMBER USING FOR LOOP
+// ==========================================
+
+class Factorial
+{
+    static void Main()
+    {
+        int num, fact = 1;
+
+        Console.Write("Enter a number: ");
+        num = Convert.ToInt32(Console.ReadLine());
+
+        for (int i = 1; i <= num; i++)
+        {
+            fact = fact * i;
+        }
+
+        Console.WriteLine("Factorial = " + fact);
+    }
+}
+
+
+// ==========================================
+// (12) RESERVED FOR PROGRAM 12
+// ==========================================
+
+
+// ==========================================
+// (13) CHECK PALINDROME NUMBER
+// ==========================================
+
+class Palindrome
+{
+    static void Main()
+    {
+        int num, temp, rem, rev = 0;
+
+        Console.Write("Enter a number: ");
+        num = Convert.ToInt32(Console.ReadLine());
+
+        temp = num;
+
+        while (num > 0)
+        {
+            rem = num % 10;
+            rev = rev * 10 + rem;
+            num = num / 10;
+        }
+
+        if (temp == rev)
+        {
+            Console.WriteLine("Number is Palindrome");
+        }
+        else
+        {
+            Console.WriteLine("Number is not Palindrome");
+        }
+    }
+}
+
+
+// ==========================================
+// (14) PRIME NUMBERS BETWEEN 1 AND 100
+// ==========================================
+
+class PrimeNumbers
+{
+    static void Main()
+    {
+        int i, j, count;
+
+        Console.WriteLine("Prime numbers between 1 and 100:");
+
+        for (i = 2; i <= 100; i++)
+        {
+            count = 0;
+
+            for (j = 1; j <= i; j++)
+            {
+                if (i % j == 0)
+                {
+                    count++;
+                }
+            }
+
+            if (count == 2)
+            {
+                Console.Write(i + " ");
+            }
+        }
+    }
+}
+
+
+// ==========================================
+// (15) FOREACH LOOP OVER STRING ARRAY
+// ==========================================
+
+class ForeachArray
+{
+    static void Main()
+    {
+        string[] names = { "Dhruv", "Rahul", "Amit", "Raj" };
+
+        Console.WriteLine("Names are:");
+
+        foreach (string name in names)
+        {
+            Console.WriteLine(name);
+        }
+    }
+}
+
+
+// ==========================================
+// (16) ONE-DIMENSIONAL ARRAY
+// ==========================================
+
+class OneDimensionalArray
+{
+    static void Main()
+    {
+        int[] arr = new int[5];
+
+        Console.WriteLine("Enter 5 elements:");
+
+        for (int i = 0; i < 5; i++)
+        {
+            arr[i] = Convert.ToInt32(Console.ReadLine());
+        }
+
+        Console.WriteLine("Array elements are:");
+
+        for (int i = 0; i < 5; i++)
+        {
+            Console.WriteLine(arr[i]);
+        }
+    }
+}
+
+
+// ==========================================
+// (17) TWO-DIMENSIONAL RECTANGULAR ARRAY
+// ==========================================
+
+class TwoDArray
+{
+    static void Main()
+    {
+        int[,] arr = new int[2, 2];
+
+        Console.WriteLine("Enter 4 elements:");
+
+        for (int i = 0; i < 2; i++)
+        {
+            for (int j = 0; j < 2; j++)
+            {
+                arr[i, j] = Convert.ToInt32(Console.ReadLine());
+            }
+        }
+
+        Console.WriteLine("Array elements are:");
+
+        for (int i = 0; i < 2; i++)
+        {
+            for (int j = 0; j < 2; j++)
+            {
+                Console.Write(arr[i, j] + "\t");
+            }
+
+            Console.WriteLine();
+        }
+    }
+}
+
+
+// ==========================================
+// (18) JAGGED ARRAY
+// ==========================================
+
+class JaggedArray
+{
+    static void Main()
+    {
+        int[][] arr = new int[3][];
+
+        arr[0] = new int[2];
+        arr[1] = new int[3];
+        arr[2] = new int[4];
+
+        Console.WriteLine("Enter array elements:");
+
+        for (int i = 0; i < arr.Length; i++)
+        {
+            for (int j = 0; j < arr[i].Length; j++)
+            {
+                arr[i][j] = Convert.ToInt32(Console.ReadLine());
+            }
+        }
+
+        Console.WriteLine("Jagged array elements are:");
+
+        for (int i = 0; i < arr.Length; i++)
+        {
+            for (int j = 0; j < arr[i].Length; j++)
+            {
+                Console.Write(arr[i][j] + "\t");
+            }
+
+            Console.WriteLine();
+        }
+    }
+}
+
+
+// ==========================================
+// (19) COUNT VOWELS AND CONSONANTS
+// ==========================================
+
+class VowelsConsonants
+{
+    static void Main()
+    {
+        string str;
+        int vowels = 0, consonants = 0;
+
+        Console.Write("Enter a string: ");
+        str = Console.ReadLine();
+
+        foreach (char ch in str.ToLower())
+        {
+            if (ch >= 'a' && ch <= 'z')
+            {
+                if (ch == 'a' || ch == 'e' || ch == 'i' ||
+                    ch == 'o' || ch == 'u')
+                {
+                    vowels++;
+                }
+                else
+                {
+                    consonants++;
+                }
+            }
+        }
+
+        Console.WriteLine("Vowels = " + vowels);
+        Console.WriteLine("Consonants = " + consonants);
+    }
+}
+
+
+// ==========================================
+// (20) REVERSE A STRING USING FOR LOOP
+// ==========================================
+
+class ReverseString
+{
+    static void Main()
+    {
+        string str, rev = "";
+
+        Console.Write("Enter a string: ");
+        str = Console.ReadLine();
+
+        for (int i = str.Length - 1; i >= 0; i--)
+        {
+            rev = rev + str[i];
+        }
+
+        Console.WriteLine("Reverse string = " + rev);
+    }
+}
