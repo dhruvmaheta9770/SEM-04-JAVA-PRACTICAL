@@ -1,1 +1,457 @@
 https://chatgpt.com/share/6b2e8d62-c33c-83ec-8c8e-c50c9b5da7d2?ogimg=plain
+
+
+// ==========================================
+// PROGRAM 1: Swap Two Numbers Using Arithmetic Operators
+// ==========================================
+
+using System;
+
+class SwapNumbers
+{
+    static void Main(string[] args)
+    {
+        int a = 10, b = 20;
+
+        Console.WriteLine("Before Swapping:");
+        Console.WriteLine("a = " + a);
+        Console.WriteLine("b = " + b);
+
+        a = a + b;
+        b = a - b;
+        a = a - b;
+
+        Console.WriteLine("After Swapping:");
+        Console.WriteLine("a = " + a);
+        Console.WriteLine("b = " + b);
+
+        Console.ReadLine();
+    }
+}
+
+
+// ==========================================
+// PROGRAM 2: Sum, Difference, Product and Quotient
+// ==========================================
+
+using System;
+
+class ArithmeticOperations
+{
+    static void Main(string[] args)
+    {
+        int a = 20, b = 10;
+
+        int sum = a + b;
+        int difference = a - b;
+        int product = a * b;
+        int quotient = a / b;
+
+        Console.WriteLine("First Number = " + a);
+        Console.WriteLine("Second Number = " + b);
+
+        Console.WriteLine("Sum = " + sum);
+        Console.WriteLine("Difference = " + difference);
+        Console.WriteLine("Product = " + product);
+        Console.WriteLine("Quotient = " + quotient);
+
+        Console.ReadLine();
+    }
+}
+
+
+// ==========================================
+// PROGRAM 3: Relational Operators
+// ==========================================
+
+using System;
+
+class RelationalOperators
+{
+    static void Main(string[] args)
+    {
+        int a = 20, b = 10;
+
+        Console.WriteLine("First Number = " + a);
+        Console.WriteLine("Second Number = " + b);
+
+        Console.WriteLine("a == b : " + (a == b));
+        Console.WriteLine("a != b : " + (a != b));
+        Console.WriteLine("a > b : " + (a > b));
+        Console.WriteLine("a < b : " + (a < b));
+        Console.WriteLine("a >= b : " + (a >= b));
+        Console.WriteLine("a <= b : " + (a <= b));
+
+        Console.ReadLine();
+    }
+}
+
+
+// ==========================================
+// PROGRAM 4: Check Positive, Negative or Zero
+// ==========================================
+
+using System;
+
+class PositiveNegative
+{
+    static void Main(string[] args)
+    {
+        int num = -5;
+
+        if (num > 0)
+        {
+            Console.WriteLine("Number is Positive");
+        }
+        else if (num < 0)
+        {
+            Console.WriteLine("Number is Negative");
+        }
+        else
+        {
+            Console.WriteLine("Number is Zero");
+        }
+
+        Console.ReadLine();
+    }
+}
+
+
+// ==========================================
+// PROGRAM 5: Largest Among Three Numbers Using Nested If
+// ==========================================
+
+using System;
+
+class LargestNumber
+{
+    static void Main(string[] args)
+    {
+        int a = 10, b = 25, c = 15;
+
+        if (a > b)
+        {
+            if (a > c)
+            {
+                Console.WriteLine("A is Largest");
+            }
+            else
+            {
+                Console.WriteLine("C is Largest");
+            }
+        }
+        else
+        {
+            if (b > c)
+            {
+                Console.WriteLine("B is Largest");
+            }
+            else
+            {
+                Console.WriteLine("C is Largest");
+            }
+        }
+
+        Console.ReadLine();
+    }
+}
+
+
+// ==========================================
+// PROGRAM 6: Print Day of Week Using Switch Case
+// ==========================================
+
+using System;
+
+class DayOfWeek
+{
+    static void Main(string[] args)
+    {
+        int day;
+
+        Console.WriteLine("Days of the Week:");
+        Console.WriteLine("1. Monday");
+        Console.WriteLine("2. Tuesday");
+        Console.WriteLine("3. Wednesday");
+        Console.WriteLine("4. Thursday");
+        Console.WriteLine("5. Friday");
+        Console.WriteLine("6. Saturday");
+        Console.WriteLine("7. Sunday");
+
+        Console.Write("\nEnter day number (1-7): ");
+        day = Convert.ToInt32(Console.ReadLine());
+
+        switch (day)
+        {
+            case 1:
+                Console.WriteLine("Selected Day: Monday");
+                break;
+
+            case 2:
+                Console.WriteLine("Selected Day: Tuesday");
+                break;
+
+            case 3:
+                Console.WriteLine("Selected Day: Wednesday");
+                break;
+
+            case 4:
+                Console.WriteLine("Selected Day: Thursday");
+                break;
+
+            case 5:
+                Console.WriteLine("Selected Day: Friday");
+                break;
+
+            case 6:
+                Console.WriteLine("Selected Day: Saturday");
+                break;
+
+            case 7:
+                Console.WriteLine("Selected Day: Sunday");
+                break;
+
+            default:
+                Console.WriteLine("Invalid Day Number!");
+                break;
+        }
+
+        Console.ReadLine();
+    }
+}
+
+
+// ==========================================
+// PROGRAM 7: First 10 Natural Numbers Using For Loop
+// ==========================================
+
+using System;
+
+class NaturalNumbers
+{
+    static void Main(string[] args)
+    {
+        Console.WriteLine("First 10 Natural Numbers:");
+
+        for (int i = 1; i <= 10; i++)
+        {
+            Console.WriteLine(i);
+        }
+
+        Console.ReadLine();
+    }
+}
+
+
+// ==========================================
+// PROGRAM 8: Even Numbers Up to 50 Using While Loop
+// ==========================================
+
+using System;
+
+class EvenNumbers
+{
+    static void Main(string[] args)
+    {
+        int i = 2;
+
+        Console.WriteLine("Even Numbers up to 50:");
+
+        while (i <= 50)
+        {
+            Console.WriteLine(i);
+            i = i + 2;
+        }
+
+        Console.ReadLine();
+    }
+}
+
+
+// ==========================================
+// PROGRAM 9: Accept Numbers Until Zero Using Do-While Loop
+// ==========================================
+
+using System;
+
+class AcceptNumbers
+{
+    static void Main(string[] args)
+    {
+        int num;
+
+        do
+        {
+            Console.Write("Enter a number (0 to stop): ");
+            num = Convert.ToInt32(Console.ReadLine());
+
+        } while (num != 0);
+
+        Console.WriteLine("Zero entered. Program stopped.");
+
+        Console.ReadLine();
+    }
+}
+
+using System;
+
+// ==========================================
+// PROGRAM 10 (a): Natural Number Series
+// Series: 1 2 3 4 5 ... n
+// ==========================================
+
+class SeriesA
+{
+    static void Main(string[] args)
+    {
+        int n;
+
+        Console.Write("Enter value of n: ");
+        n = Convert.ToInt32(Console.ReadLine());
+
+        for (int i = 1; i <= n; i++)
+        {
+            Console.Write(i + " ");
+        }
+
+        Console.ReadLine();
+    }
+}
+
+
+// ==========================================
+// PROGRAM 10 (b): Odd Number Series
+// Series: 1 3 5 7 9 ... n
+// ==========================================
+
+class SeriesB
+{
+    static void Main(string[] args)
+    {
+        int n;
+
+        Console.Write("Enter value of n: ");
+        n = Convert.ToInt32(Console.ReadLine());
+
+        for (int i = 1; i <= n; i += 2)
+        {
+            Console.Write(i + " ");
+        }
+
+        Console.ReadLine();
+    }
+}
+
+
+// ==========================================
+// PROGRAM 10 (c): Sum of Even Numbers
+// Series: 2 + 4 + 6 + 8 ... n
+// ==========================================
+
+class SeriesC
+{
+    static void Main(string[] args)
+    {
+        int n, sum = 0;
+
+        Console.Write("Enter value of n: ");
+        n = Convert.ToInt32(Console.ReadLine());
+
+        for (int i = 2; i <= n; i += 2)
+        {
+            Console.Write(i);
+
+            sum = sum + i;
+
+            if (i + 2 <= n)
+                Console.Write(" + ");
+        }
+
+        Console.WriteLine(" = " + sum);
+
+        Console.ReadLine();
+    }
+}
+
+
+// ==========================================
+// PROGRAM 10 (d): Arithmetic Progression (AP)
+// Series: 1 + 4 + 7 + 10 ... n
+// ==========================================
+
+class SeriesD
+{
+    static void Main(string[] args)
+    {
+        int n;
+
+        Console.Write("Enter value of n: ");
+        n = Convert.ToInt32(Console.ReadLine());
+
+        for (int i = 1; i <= n; i += 3)
+        {
+            Console.Write(i);
+
+            if (i + 3 <= n)
+                Console.Write(" + ");
+        }
+
+        Console.ReadLine();
+    }
+}
+
+
+// ==========================================
+// PROGRAM 10 (e): Fibonacci Series
+// Series: 0 1 1 2 3 5 8 13 ... n
+// ==========================================
+
+class SeriesE
+{
+    static void Main(string[] args)
+    {
+        int n, a = 0, b = 1, c;
+
+        Console.Write("Enter value of n: ");
+        n = Convert.ToInt32(Console.ReadLine());
+
+        while (a <= n)
+        {
+            Console.Write(a + " ");
+
+            c = a + b;
+            a = b;
+            b = c;
+        }
+
+        Console.ReadLine();
+    }
+}
+
+
+// ==========================================
+// PROGRAM 10 (f): Multiplicative Recurrence
+// Series: 1 2 2 4 8 32 256 ... n
+// ==========================================
+
+class SeriesF
+{
+    static void Main(string[] args)
+    {
+        int n, a = 1, b = 2, c;
+
+        Console.Write("Enter value of n: ");
+        n = Convert.ToInt32(Console.ReadLine());
+
+        while (a <= n)
+        {
+            Console.Write(a + " ");
+
+            c = a * b;
+            a = b;
+            b = c;
+        }
+
+        Console.ReadLine();
+    }
+}
